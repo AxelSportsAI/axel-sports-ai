@@ -1,0 +1,21 @@
+# Never commit secrets or private material
+.env
+.env.*
+*.key
+*.pem
+*.p8
+*.p12
+*.jks
+*.keystore
+google-services.json
+GoogleService-Info.plist
+service-account*.json
+*credentials*.json
+# System and editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+# Large raw media (publish compressed versions only)
+*.mov
+*.MOV
