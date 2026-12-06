@@ -30,21 +30,21 @@ It is a real product, live today on iPhone and Android: **20,000+ downloads**, *
 Real Mirrors, recorded in the app: a player's movement next to a pro's, frame by frame. The skeleton turns red where the movement differs, and Axel, the AI Companion, says what to change.
 
 <p align="center">
-  <a href="assets/demos/axel-mirror-free-kick-en.mp4"><img src="assets/demos/axel-mirror-free-kick.gif" alt="Axel Mirror: a player's free kick side by side with Cristiano Ronaldo's, the faults in red, Axel explaining each one" width="720"></a><br>
+  <a href="https://axelsportsai.github.io/axel-sports-ai/assets/demos/axel-mirror-free-kick-en.mp4"><img src="assets/demos/axel-mirror-free-kick.gif" alt="Axel Mirror: a player's free kick side by side with Cristiano Ronaldo's, the faults in red, Axel explaining each one" width="720"></a><br>
   <sub>⚽ Football: a free kick next to Cristiano Ronaldo's.<br>
-  ▶ Full video (34 s): <a href="assets/demos/axel-mirror-free-kick-en.mp4">English</a> · <a href="assets/demos/axel-mirror-free-kick-fr.mp4">Français</a></sub>
+  ▶ Full video (34 s): <a href="https://axelsportsai.github.io/axel-sports-ai/assets/demos/axel-mirror-free-kick-en.mp4">English</a> · <a href="https://axelsportsai.github.io/axel-sports-ai/assets/demos/axel-mirror-free-kick-fr.mp4">Français</a></sub>
 </p>
 
 <p align="center">
-  <a href="assets/demos/axel-mirror-free-throw-en.mp4"><img src="assets/demos/axel-mirror-free-throw.gif" alt="Axel Mirror: a player's free throw side by side with Devin Booker's, the faults in red" width="720"></a><br>
+  <a href="https://axelsportsai.github.io/axel-sports-ai/assets/demos/axel-mirror-free-throw-en.mp4"><img src="assets/demos/axel-mirror-free-throw.gif" alt="Axel Mirror: a player's free throw side by side with Devin Booker's, the faults in red" width="720"></a><br>
   <sub>🏀 Basketball: a free throw next to Devin Booker's.<br>
-  ▶ Full video (48 s): <a href="assets/demos/axel-mirror-free-throw-en.mp4">English</a> · <a href="assets/demos/axel-mirror-free-throw-fr.mp4">Français</a></sub>
+  ▶ Full video (48 s): <a href="https://axelsportsai.github.io/axel-sports-ai/assets/demos/axel-mirror-free-throw-en.mp4">English</a> · <a href="https://axelsportsai.github.io/axel-sports-ai/assets/demos/axel-mirror-free-throw-fr.mp4">Français</a></sub>
 </p>
 
 <p align="center">
-  <a href="assets/demos/axel-mirror-forehand-en.mp4"><img src="assets/demos/axel-mirror-forehand.gif" alt="Axel Mirror: a player's forehand side by side with Iga Swiatek's, the faults in red" width="720"></a><br>
+  <a href="https://axelsportsai.github.io/axel-sports-ai/assets/demos/axel-mirror-forehand-en.mp4"><img src="assets/demos/axel-mirror-forehand.gif" alt="Axel Mirror: a player's forehand side by side with Iga Swiatek's, the faults in red" width="720"></a><br>
   <sub>🎾 Tennis: a forehand next to Iga Swiatek's.<br>
-  ▶ Full video (42 s): <a href="assets/demos/axel-mirror-forehand-en.mp4">English</a> · <a href="assets/demos/axel-mirror-forehand-fr.mp4">Français</a></sub>
+  ▶ Full video (42 s): <a href="https://axelsportsai.github.io/axel-sports-ai/assets/demos/axel-mirror-forehand-en.mp4">English</a> · <a href="https://axelsportsai.github.io/axel-sports-ai/assets/demos/axel-mirror-forehand-fr.mp4">Français</a></sub>
 </p>
 
 ## What makes Axel different?
