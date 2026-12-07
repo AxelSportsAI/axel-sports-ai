@@ -71,6 +71,8 @@ We share free tools with the developer community:
 |---|---|
 | [pose-angles](https://github.com/AxelSportsAI/pose-angles) | Measure joint angles (knee, elbow, hip…) on a sports video, with MediaPipe. |
 | [awesome-ai-sports](https://github.com/AxelSportsAI/awesome-ai-sports) | Open datasets, models and sports science for AI in sport, sorted by sport. |
+| [athlete-radar](https://github.com/AxelSportsAI/athlete-radar) | Which athletes the world is searching for right now: Google Trends matched to Wikidata fact sheets. Runs our athlete pages. |
+| [pagespeed-weekly](https://github.com/AxelSportsAI/pagespeed-weekly) | A site's PageSpeed scores and Core Web Vitals every week in one CSV, with the 3 fixes that save the most time. |
 
 > This repository presents Axel Sports AI. The app's source code, models and analysis algorithms are proprietary and are not published here.
 
